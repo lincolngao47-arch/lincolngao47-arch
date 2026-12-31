@@ -1,4 +1,4 @@
-# Hi, I'm Lincoln (`President787`)
+# Hi, I'm Lincoln (`PresidentQTX`)
 
 Builder focused on **developer tools, local-first AI systems, and cross-device workflows**.
 
