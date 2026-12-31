@@ -1,8 +1,8 @@
 # Hi, I'm Lincoln (`President787`)
 
-Builder focused on **developer tools, local-first AI systems, cross-device workflows, and competitive programming**.
+Builder focused on **developer tools, local-first AI systems, and cross-device workflows**.
 
-Currently building **[LumiLearns](https://lumilearns.com)** — a Python & C++17 learning IDE and USACO teaching platform.
+Currently working on an invite-only coding & USACO learning studio — **[request early preview](https://lincolngao47-arch.github.io/lumilearns-preview/)**.
 
 ---
 
@@ -14,7 +14,6 @@ Currently building **[LumiLearns](https://lumilearns.com)** — a Python & C++17
 | **[homelab-hud](https://github.com/lincolngao47-arch/homelab-hud)** | Swift · Metal · Python · PowerShell | Zero-RGB OLED monochrome telemetry, native 120Hz macOS Metal screen savers/wallpapers, and a zero-dependency Tailscale HTTPS bridge. |
 | **[tactile-dos-bento](https://github.com/lincolngao47-arch/tactile-dos-bento)** | Astro 5 · TypeScript · CSS | Bilingual (`EN` / `中文`) Light & Dark Bento personal website & editorial archive starter template. |
 | **[home-ai](https://github.com/lincolngao47-arch/home-ai)** | Web · Tailscale · Ollama | Bilingual, accessible portal for a private Ollama + Open WebUI server with live health checks. |
-| **[usaco-cpp-toolkit](https://github.com/lincolngao47-arch/usaco-cpp-toolkit)** | C++17 · GitHub Actions | CI-verified USACO Bronze contest solutions, reusable competitive programming templates, and automated sample test runner. |
 | **[Ghostline](https://github.com/Collab2Dev/Ghostline)** | Swift · Node.js · macOS | Quiet macOS in-place sentence-rewriting companion supporting local and cloud models (`Collab2Dev`). |
 
 ---
